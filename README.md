@@ -15,9 +15,6 @@
 - ✨ Creating bugs since 2021
 
 
-- 🌱 I’m currently learning Spring-boot
-  
-
 - ❓ Ask me about anything related to MERN stack, react and javascript
 
 
