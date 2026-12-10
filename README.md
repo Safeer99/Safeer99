@@ -76,7 +76,7 @@
 | :--- | :--- | :--- | :--- |
 | **web-works** | Multi-Tenant SaaS Website Builder | `TypeScript` | [Repo](https://github.com/Safeer99/web-works) |
 | **Multi-tenant-task-manager** | Backend for a multi-tenant task manager application | `Java` · `Spring Boot` | [Repo](https://github.com/Safeer99/Multi-tenant-task-manager) |
-| **jira-clone** | Full-stack project &amp; issue tracking web app | `TypeScript` | [Repo](https://github.com/Safeer99/jira-clone) · [Live](https://jira-clone-kappa-nine.vercel.app) |
+| **jira-clone** | Full-stack project &amp; issue tracking web app | `TypeScript` | [Repo](https://github.com/Safeer99/jira-clone) |
 | **ai-teammates** | Autonomous AI teammates with custom roles, long-term memory, and cloud computers | `TypeScript` · `Next.js` | [Repo](https://github.com/Safeer99/ai-teammates) |
 
 <br />
@@ -90,6 +90,16 @@
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Safeer99&theme=tokyonight" alt="Safeer's GitHub Stats" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Safeer99&theme=tokyonight" alt="Top Languages by Repo" />
+</div>
+
+<br />
+
+## 🎧 Currently Listening To
+
+<div align="center">
+  <a href="https://open.spotify.com/" target="_blank">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=z1mp6ixbpfz6vlw5byp7hfgqx&cover_image=true&theme=spotify-embed&show_offline=false&background_color=1a1b27t&interchange=true&border_radius=12&bar_color=22d3ee&bar_color_cover=true&mode=dark" alt="Spotify Currently Listening To" />
+  </a>
 </div>
 
 <br />
